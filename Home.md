@@ -1,4 +1,4 @@
-
+```c
 #include <stdio.h>
 int main()
 {
@@ -143,3 +143,4 @@ int main()
 //	printf("%d\n", q);
 //		
 //}
+```
